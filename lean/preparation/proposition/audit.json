@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At length one the list product has one factor. At physical dimension one there is one word. Length zero is outside the quantified claim.",
+      "clause": "positive-parameters-and-ordered-trace",
+      "conclusion": "The ordered trace coordinate in Definition 2.1 and equation 2.1 gives the generators of the complex span in the target.",
+      "definitions": "A word is a function from positions to letters. Its coordinate is the trace of the ordered matrix product indexed by that word.",
+      "dependencies": "The standard tensor basis identifies tensors with complex functions on words. The increasing list order is the order of tensor positions.",
+      "hypotheses": "The outer implications impose positive physical dimension and length. Both final claims require positive bond dimension. The complex matrix entries are unrestricted.",
+      "nonvacuity": "The word set contains a constant word, and the complex matrix tuple space includes the tuple of identity matrices.",
+      "quantifiers": "The proposition quantifies over every positive physical dimension and length. For each positive bond dimension the complex trace parametrization ranges over every matrix tuple.",
+      "scope_and_credit": "The parametrization is that of De Lazzari, Motwani, and Seynnaeve in Definition 2.1. Starting indices at zero is an indexing convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At length one every shift is trivial. Shorter-period words are still tested against every cyclic shift.",
+      "clause": "cyclic-span-and-ambient-space",
+      "conclusion": "The membership equivalence gives equality with the cyclic fixed subspace. Its forward implication is the inclusion of Observation 2.5.",
+      "definitions": "The left side is membership in the complex span of the trace image. On the right, finite addition modulo length expresses position rotation.",
+      "dependencies": "The image span contains its Zariski closure because finite-dimensional complex linear subspaces are Zariski closed. The image is contained in its closure.",
+      "hypotheses": "The field is complex, and positive length supplies the intended nonempty cyclic position set.",
+      "nonvacuity": "Each word orbit gives a nonzero indicator vector. Trace invariance under rotation puts the trace vectors in the fixed space.",
+      "quantifiers": "At each relevant bond dimension the equivalence quantifies over every complex function on words and tests invariance at every word and cyclic shift.",
+      "scope_and_credit": "Section 2.1 and Observation 2.5 identify the physical dimension in the ambient space. The manuscript records the printing error in Question 2.6.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At length one the grid is zero and one. Repeated rows give the same row span as the set of distinct sampled rows.",
+      "clause": "finite-rational-row-rank",
+      "conclusion": "The sampled span has the rational row rank of the frozen manuscript matrix, with integer trace entries viewed in the rationals.",
+      "definitions": "Each row records the ordered traces from one matrix tuple, and each column corresponds to one word. The dimension of the row span is the row rank.",
+      "dependencies": "Linear combinations of trace coordinates have degree at most the length in each entry, so the grid detects vanishing. Integer minors vanish over the rationals exactly when they vanish over the complex numbers.",
+      "hypotheses": "Every grid entry is a natural value strictly below length plus one, cast to a rational. The surrounding parameter range is positive.",
+      "nonvacuity": "There are finitely many sampled rows. At every positive size the grid includes identity and zero matrices.",
+      "quantifiers": "The sampling range includes every choice of a grid value independently for each matrix label, row and column at a given bond dimension.",
+      "scope_and_credit": "The grid and rational rank come from the editorial formulation. The original paper supplies the ordered trace parametrization used to form the rows.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identity has greatest common divisor equal to the length. At length one the count is the alphabet size. A one-letter alphabet gives one orbit.",
+      "clause": "cyclic-orbit-count",
+      "conclusion": "Division of the sum by length gives the cyclic word orbit count and hence the dimension of the cyclic fixed subspace.",
+      "definitions": "The greatest common divisor of shift and length counts position cycles. A fixed word assigns one letter to each such cycle.",
+      "dependencies": "Burnside counting gives the sum over shifts. Grouping shifts by their orders recovers the divisor sum weighted by the Euler totient function in equation 2.2.",
+      "hypotheses": "Positive length permits division by the group order. The sum is an exact multiple of the group order by orbit counting.",
+      "nonvacuity": "At positive alphabet sizes constant words exist and contribute at least one orbit to the dimension.",
+      "quantifiers": "For each positive alphabet size and length, the sum includes every rotation of the positions, starting at the identity.",
+      "scope_and_credit": "Definition 2.11 and Remark 2.12 identify necklaces and their count. The target uses the equivalent sum over individual shifts.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When the length is one, the interval is empty and the formula gives one. When every size below the length is deficient, it gives the length.",
+      "clause": "threshold-formula",
+      "conclusion": "The deficient positive sizes form an initial interval. One plus their number is the proposed first size giving equality.",
+      "definitions": "The filtered finite set counts just the candidate bond dimensions whose rational sample rank is strictly below the necklace count.",
+      "dependencies": "The formula uses finite-grid detection of the full trace span, the orbit dimension, the upper bound at the length, and monotonicity by padding matrices with zero blocks.",
+      "hypotheses": "Trace invariance bounds the sample rank by the necklace count, and full cyclic spanning is attained at bond dimension equal to the length.",
+      "nonvacuity": "The finite matrix ranks and explicit orbit sum determine a positive integer bounded above by the length for each parameter pair.",
+      "quantifiers": "For every positive physical dimension and length the formula considers each positive candidate bond dimension strictly below the length.",
+      "scope_and_credit": "Question 2.6 requests the minimum. The rank expression is editorial, and the known bound is credited to Proposition 3.11 cited in the source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At length one the minimum is one. A one-letter alphabet spans its one-dimensional cyclic space already with bond dimension one by the trace of the identity.",
+      "clause": "least-positive-bond-dimension",
+      "conclusion": "The stated threshold itself is positive and gives equality, and every positive dimension giving equality is at least the threshold.",
+      "definitions": "The least-element predicate includes membership in the indicated set and a lower bound against every element of the set.",
+      "dependencies": "The rank-deficient sizes form an initial interval by zero padding, which preserves the traces of positive-length products. The upper bound ensures that all deficiencies are counted.",
+      "hypotheses": "The set requires positive bond dimension and equality of the complex span with the cyclic invariant subspace.",
+      "nonvacuity": "The original paper reports equality when bond dimension equals length, so the set whose minimum is sought is inhabited at each positive length.",
+      "quantifiers": "For each positive physical dimension and length, leastness is tested against all natural bond dimensions satisfying positivity and cyclic-span equality.",
+      "scope_and_credit": "The minimum is what Question 2.6 requests. The paper credits Czapliński, Michałek, and Seynnaeve for equality at bond dimension equal to length.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality holds at the threshold itself and at every larger size, including the length and beyond. Positive sizes below the threshold give strict inclusion.",
+      "clause": "all-positive-equality-cases",
+      "conclusion": "If a positive size gives equality then it is at least the threshold. Every positive size at or above the threshold gives equality.",
+      "definitions": "It uses the same complex trace span and cyclic fixed space as the leastness assertion, with the same explicit threshold.",
+      "dependencies": "Leastness yields the forward implication. The reverse implication uses zero padding and the inclusion of all trace spans in the cyclic fixed space.",
+      "hypotheses": "The size under consideration is positive. Positive word length ensures zero padding preserves the ordered traces.",
+      "nonvacuity": "At each positive physical dimension and length every bond dimension at least the length gives an equality case.",
+      "quantifiers": "The last quantifier covers every positive bond dimension, including those outside the finite count, for every positive physical dimension and length.",
+      "scope_and_credit": "This gives the full parameter criterion requested by the second item of Problem 1.1, which the original authors explicitly link to Question 2.6.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4b49dd8c83cb3be03734235a824e342b442f1dd4e559666179d16d4ce4e995a4",
+  "repository": "lean4human/L4H-20261211-030742-F751-MinimumBondDimensionForCyclicTensorSpan",
+  "reviewer_operation": "site-review-LtADYY-1aM1q3pSI3usIYktBFMvFWXuzBPgo3lX8HKQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The two source locations ask for the least bond dimension and all equality cases at positive sizes. The fixed proposition accounts for the complex ordered trace map, all positive parameters, the cyclic fixed space, the finite rational sample rank, the necklace count, the cutoff, its attainment and leastness, and both directions of the equality criterion. The physical dimension follows Definition 2.1 and Observation 2.5, and the manuscript records the printing error in Question 2.6. The cited bound and strict-inclusion cases receive credit for their respective scopes.",
+  "source_digest": "157e3fb6ba7bff8cc5a64e0f427832a1a9e515f5467f964b37dcd50363666c0e",
+  "target_id": "proposition"
+}
