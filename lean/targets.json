@@ -24,6 +24,30 @@
           "value": "该阈值精确判定均匀矩阵乘积态的有序迹坐标何时在线性张成后填满循环对称性允许的整个张量空间。"
         }
       },
+      "review": {
+        "boundary_cases": "Length one gives an empty count and threshold one. A one-letter alphabet has one cyclic orbit. The sum includes the identity shift, and the final criterion includes equality at the cutoff.",
+        "correspondence": {
+          "conclusion": "The threshold is one plus the number of smaller positive bond dimensions below the length with rank deficiency. It is the least positive dimension giving equality, and equality holds precisely at or above it.",
+          "correspondence": "The finite grid detects the full complex trace span and the necklace count gives the ambient dimension. The known bound at the length and monotonicity justify counting the preceding deficient dimensions.",
+          "definitions": "Definition 2.1 and equation 2.1 give the ambient tensor space and trace map. Section 2.1 defines the cyclic fixed subspace. Definition 2.11 and Remark 2.12 give its necklace basis and dimension.",
+          "hypotheses": "The size parameters are arbitrary positive natural numbers. Complex input entries are unrestricted for the original span, with a separate independent integer grid for computation of rational row rank.",
+          "reviewer": "site-review-LtADYY-1aM1q3pSI3usIYktBFMvFWXuzBPgo3lX8HKQ",
+          "scope": "The frozen statement specifies the answer to Question 2.6 by a finite rank formula. It uses the physical dimension defined around Observation 2.5. The authors posed the question, and the formula is editorial.",
+          "source_statement": "The second item of Problem 1.1 and Question 2.6 pose the same cutoff question. For fixed positive physical dimension and length, determine the least positive bond dimension giving the full cyclic span."
+        },
+        "dependencies": "The correspondence uses the trace parametrization, the image and closure span identity, finite-grid polynomial interpolation, cyclic invariance and Burnside counting, and the known bound at the length with zero padding for larger bond dimensions.",
+        "domains": "All three parameters are positive natural numbers. The word coordinate space is complex, and the integer samples are interpreted over the rationals.",
+        "evidence": {
+          "audit_sha256": "fcaa0c31b611477b268b0ea01972922715c362b8ff2bfe3bdcdebcd764621cea",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4b49dd8c83cb3be03734235a824e342b442f1dd4e559666179d16d4ce4e995a4"
+        },
+        "nonvacuity": "The original paper reports attainment at bond dimension equal to the positive length. There is thus a positive dimension giving equality for each indicated pair of parameters.",
+        "preparer": "site-publication-821321f082aa89f92b46c0f2f7456815e98ad9a8",
+        "reviewer": "site-review-LtADYY-1aM1q3pSI3usIYktBFMvFWXuzBPgo3lX8HKQ",
+        "source_sha256": "157e3fb6ba7bff8cc5a64e0f427832a1a9e515f5467f964b37dcd50363666c0e",
+        "target_digest": "ced0dbe552c83b0e313ef32298defdb306b4d2f7e05a771d498cd3358d4a578e"
+      },
       "source": {
         "authors": [
           "Claudia De Lazzari",
@@ -36,7 +60,7 @@
         "revision": "821321f082aa89f92b46c0f2f7456815e98ad9a8",
         "sha256": "157e3fb6ba7bff8cc5a64e0f427832a1a9e515f5467f964b37dcd50363666c0e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ced0dbe552c83b0e313ef32298defdb306b4d2f7e05a771d498cd3358d4a578e"
     }
   }
