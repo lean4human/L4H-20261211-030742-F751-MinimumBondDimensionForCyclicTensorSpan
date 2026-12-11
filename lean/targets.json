@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-030742-F751-MinimumBondDimensionForCyclicTensorSpan",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $n$ and $d$ be arbitrary positive integers. For each positive integer $m$, take all $n$-tuples $A=(A_0,\\ldots,A_{n-1})$ of complex $m\\times m$ matrices and define the tensor $\\phi_{m,n,d}(A)\\in(\\mathbb C^n)^{\\otimes d}$ by its coordinates in the standard tensor basis.\n\n$$\n(\\phi_{m,n,d}(A))_{i}=\\operatorname{tr}(A_{i_0}\\cdots A_{i_{d-1}}),\n\\qquad i=(i_0,\\ldots,i_{d-1})\\in\\{0,\\ldots,n-1\\}^{d}.\n$$\n\nLet $\\mathrm{uMPS}(m,n,d)$ be the Zariski closure of the image of $\\phi_{m,n,d}$ and put $S_{m,n,d}=\\operatorname{span}_{\\mathbb C}\\mathrm{uMPS}(m,n,d)$. Write $\\operatorname{Cyc}^{d}(\\mathbb C^n)$ for the subspace invariant under cyclic rotation of the $d$ tensor factors.\n\nDetermine the least positive bond dimension $b(n,d)$ for which $S_{m,n,d}=\\operatorname{Cyc}^{d}(\\mathbb C^n)$. Characterize all positive $m,n,d$ for which this equality holds.\n\nThe Lean target asks for an exact finite rank formula for the threshold. Take $E_{m,n,d}$ to be the integer matrix with one column per length-$d$ word $i$ and one row per $n$-tuple $A$ of $m\\times m$ matrices whose entries independently range over $\\{0,\\ldots,d\\}$. The entry is $\\operatorname{tr}(A_{i_0}\\cdots A_{i_{d-1}})$. Let $N(n,d)=\\frac{1}{d}\\sum_{s=0}^{d-1}n^{\\gcd(d,s)}$ be the number of orbits of words under cyclic rotation. Prove that\n\n$$\nb(n,d)=1+\\#\\bigl\\{m\\in\\{1,\\ldots,d-1\\}:\n  \\operatorname{rank}_{\\mathbb Q} E_{m,n,d}<N(n,d)\\bigr\\}.\n$$\n\nShow that this value is the least positive bond dimension giving equality and that $S_{m,n,d}=\\operatorname{Cyc}^{d}(\\mathbb C^n)$ holds exactly when $m\\ge b(n,d)$.",
+          "title": "Minimum bond dimension for uniform matrix product states to span the cyclic tensor space",
+          "value": "The threshold identifies exactly when ordered trace coordinates of uniform matrix product states realize the full space permitted by cyclic symmetry after taking the linear span."
+        },
+        "zh": {
+          "statement": "任取正整数 $n$ 和 $d$。对每个正整数 $m$，令 $A=(A_0,\\ldots,A_{n-1})$ 遍历由 $n$ 个复 $m\\times m$ 矩阵组成的元组。在标准张量基下，按下式定义张量 $\\phi_{m,n,d}(A)\\in(\\mathbb C^n)^{\\otimes d}$ 的坐标。\n\n$$\n(\\phi_{m,n,d}(A))_{i}=\\operatorname{tr}(A_{i_0}\\cdots A_{i_{d-1}}),\n\\qquad i=(i_0,\\ldots,i_{d-1})\\in\\{0,\\ldots,n-1\\}^{d}.\n$$\n\n记 $\\mathrm{uMPS}(m,n,d)$ 为 $\\phi_{m,n,d}$ 的像的 Zariski 闭包，令 $S_{m,n,d}=\\operatorname{span}_{\\mathbb C}\\mathrm{uMPS}(m,n,d)$。记 $\\operatorname{Cyc}^{d}(\\mathbb C^n)$ 为在 $d$ 个张量因子循环置换下不变的子空间。\n\n求使 $S_{m,n,d}=\\operatorname{Cyc}^{d}(\\mathbb C^n)$ 成立的最小正键维数 $b(n,d)$，并刻画使该等式成立的全部正整数三元组 $m,n,d$。\n\nLean 目标给出阈值的精确有限秩公式。令 $E_{m,n,d}$ 为整数矩阵，其列由长度为 $d$ 的词 $i$ 索引，其行由 $n$ 个 $m\\times m$ 矩阵组成的元组 $A$ 索引，各矩阵的每个条目独立遍历 $\\{0,\\ldots,d\\}$。相应条目为 $\\operatorname{tr}(A_{i_0}\\cdots A_{i_{d-1}})$。令 $N(n,d)=\\frac{1}{d}\\sum_{s=0}^{d-1}n^{\\gcd(d,s)}$，即词在循环置换下的轨道数。证明\n\n$$\nb(n,d)=1+\\#\\bigl\\{m\\in\\{1,\\ldots,d-1\\}:\n  \\operatorname{rank}_{\\mathbb Q} E_{m,n,d}<N(n,d)\\bigr\\}.\n$$\n\n证明该值是使等式成立的最小正键维数，且 $S_{m,n,d}=\\operatorname{Cyc}^{d}(\\mathbb C^n)$ 当且仅当 $m\\ge b(n,d)$。",
+          "title": "均匀矩阵乘积态张成循环不变张量空间所需的最小键维数",
+          "value": "该阈值精确判定均匀矩阵乘积态的有序迹坐标何时在线性张成后填满循环对称性允许的整个张量空间。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Claudia De Lazzari",
+          "Harshit J. Motwani",
+          "Tim Seynnaeve"
+        ],
+        "locator": "Question 2.6 in Section 2.1 on page 4, restating the second item of Problem 1.1 on page 2. The ambient space is the cyclically invariant subspace defined immediately before Observation 2.5 on page 4.",
+        "path": "README.md",
+        "prior_credit": "De Lazzari, Motwani, and Seynnaeve ask for the least bond dimension. They cite Proposition 3.11 of Czapliński, Michałek, and Seynnaeve for equality when the bond dimension equals the length. Their Corollary 4.6 proves a range of strict inclusion for at least three physical levels, and Remark 4.7 gives a binary example for each bond dimension.",
+        "revision": "821321f082aa89f92b46c0f2f7456815e98ad9a8",
+        "sha256": "157e3fb6ba7bff8cc5a64e0f427832a1a9e515f5467f964b37dcd50363666c0e"
+      },
+      "state": "preparing",
+      "target_digest": "ced0dbe552c83b0e313ef32298defdb306b4d2f7e05a771d498cd3358d4a578e"
+    }
+  }
 }
